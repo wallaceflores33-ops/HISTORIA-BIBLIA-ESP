@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biblia Play Kids — Historias y Actividades Bíblicas</title>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '4105669966392714');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=4105669966392714&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<!-- Supermago -->
+<script src="https://supermago.b-cdn.net/supermago.js?ver=20250224" defer></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --coral:#FF6235;
+  --gold:#FFBA00;
+  --deep:#120730;
+  --violet:#3B1580;
+  --sky:#5FC8FF;
+  --mint:#1ECFAA;
+  --white:#fff;
+  --cream:#FFF7EE;
+  --muted:#7B6A90;
+  --text:#1E0E42;
+  --fd:'Baloo 2',sans-serif;
+  --fb:'Nunito',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);color:var(--text);background:var(--cream);overflow-x:hidden}
+
+/* ── BANNER ── */
+.top-bar{background:linear-gradient(90deg,var(--violet),var(--coral));color:#fff;text-align:center;padding:11px 16px;font-size:.8rem;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;animation:slideDown .5s ease both}
+.top-bar em{font-style:normal;background:var(--gold);color:var(--deep);padding:2px 10px;border-radius:20px;margin-right:8px;font-size:.7rem}
+
+/* ── HERO ── */
+.hero{min-height:100vh;background:linear-gradient(135deg,#120730 0%,#1F0C50 35%,#3B1580 65%,#FF6235 100%);position:relative;overflow:hidden;display:flex;align-items:center;padding:90px 20px 70px}
+.stars{position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.12) 1px,transparent 1px);background-size:42px 42px;opacity:.35}
+.glow1{position:absolute;width:700px;height:700px;background:radial-gradient(circle,rgba(255,186,0,.12) 0%,transparent 65%);top:-150px;right:-150px;border-radius:50%}
+.glow2{position:absolute;width:500px;height:500px;background:radial-gradient(circle,rgba(255,98,53,.18) 0%,transparent 65%);bottom:-100px;left:-100px;border-radius:50%}
+
+.hero-inner{max-width:1100px;margin:0 auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative;z-index:2}
+
+.badge{display:inline-flex;align-items:center;gap:8px;border:1.5px solid rgba(255,186,0,.45);background:rgba(255,186,0,.1);color:var(--gold);padding:7px 18px;border-radius:30px;font-size:.75rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:22px;animation:up .6s .2s both}
+.hero h1{font-family:var(--fd);font-size:clamp(1.9rem,3.8vw,3.1rem);font-weight:800;color:#fff;line-height:1.15;margin-bottom:22px;animation:up .6s .4s both}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{font-size:1.05rem;color:rgba(255,255,255,.78);line-height:1.7;margin-bottom:32px;animation:up .6s .6s both}
+
+.checks{display:flex;flex-direction:column;gap:9px;margin-bottom:34px;animation:up .6s .7s both}
+.check{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.88);font-size:.92rem;font-weight:600}
+.check::before{content:'✓';width:20px;height:20px;min-width:20px;border-radius:50%;background:var(--mint);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:800}
+
+.cta{display:inline-block;background:linear-gradient(135deg,var(--gold),#FF9500);color:var(--deep);font-family:var(--fd);font-size:1.1rem;font-weight:800;padding:17px 38px;border-radius:60px;text-decoration:none;text-transform:uppercase;letter-spacing:.5px;box-shadow:0 6px 28px rgba(255,186,0,.45);animation:up .6s .9s both,pulse 2s 1.8s ease-in-out infinite;transition:all .3s}
+.cta:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 14px 38px rgba(255,186,0,.55);animation:none}
+.safe{margin-top:12px;color:rgba(255,255,255,.5);font-size:.78rem;display:flex;align-items:center;gap:6px}
+
+.img-wrap{position:relative;animation:right .8s .5s both}
+.img-wrap img{width:100%;border-radius:22px;box-shadow:0 28px 70px rgba(0,0,0,.55);transform:perspective(800px) rotateY(-6deg);transition:transform .5s}
+.img-wrap:hover img{transform:perspective(800px) rotateY(0deg) scale(1.02)}
+.fb-badge{position:absolute;background:#fff;border-radius:14px;padding:9px 14px;font-size:.75rem;font-weight:700;color:var(--deep);box-shadow:0 8px 24px rgba(0,0,0,.28);display:flex;align-items:center;gap:7px}
+.fb-badge.tl{top:-14px;left:-18px;animation:float 3s ease-in-out infinite}
+.fb-badge.br{bottom:-14px;right:-18px;animation:float 3s 1.5s ease-in-out infinite}
+
+/* ── VERSE ── */
+.verse{background:linear-gradient(90deg,var(--violet),var(--coral));color:#fff;text-align:center;padding:30px 20px;font-size:1.1rem;font-weight:600;font-style:italic}
+.verse strong{display:block;color:var(--gold);font-style:normal;font-family:var(--fd);font-size:.85rem;margin-top:7px;letter-spacing:1px}
+
+/* ── SECTION COMMONS ── */
+.lbl{text-align:center;font-size:.75rem;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:var(--coral);margin-bottom:10px}
+.sh{font-family:var(--fd);font-size:clamp(1.7rem,3.2vw,2.6rem);font-weight:800;text-align:center;color:var(--deep);line-height:1.2;margin-bottom:14px}
+.sub{text-align:center;color:var(--muted);font-size:1rem;max-width:600px;margin:0 auto 60px;line-height:1.7}
+
+/* ── WHAT IS ── */
+.whatis{background:#fff;padding:100px 20px}
+.feat-grid{max-width:960px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.feat{background:var(--cream);border-radius:22px;padding:38px 26px;text-align:center;position:relative;overflow:hidden;transition:all .4s;cursor:default}
+.feat::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--coral),var(--violet));opacity:0;transition:opacity .4s;z-index:0}
+.feat:hover::before{opacity:1}
+.feat:hover{transform:translateY(-8px);box-shadow:0 22px 50px rgba(59,21,128,.22)}
+.feat:hover .fi,.feat:hover .fn,.feat:hover .fd2{color:#fff}
+.fi{font-size:2.7rem;margin-bottom:18px;display:block;position:relative;z-index:1;transition:color .4s}
+.fn{font-family:var(--fd);font-size:1.2rem;font-weight:700;color:var(--deep);margin-bottom:10px;position:relative;z-index:1;transition:color .4s}
+.fd2{color:var(--muted);font-size:.9rem;line-height:1.6;position:relative;z-index:1;transition:color .4s}
+
+/* ── BONUSES ── */
+.bonuses{background:linear-gradient(180deg,#120730 0%,#1F0C50 100%);padding:100px 20px;position:relative;overflow:hidden}
+.bonuses::before{content:'';position:absolute;width:900px;height:900px;background:radial-gradient(circle,rgba(255,98,53,.08) 0%,transparent 60%);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
+.bonuses .sh{color:#fff}
+.bonuses .lbl{color:var(--gold)}
+.bonuses .sub{color:rgba(255,255,255,.55)}
+
+/* Carousel */
+.car-wrap{max-width:960px;margin:0 auto 80px;overflow:hidden;border-radius:18px;position:relative}
+.car-wrap::before,.car-wrap::after{content:'';position:absolute;top:0;bottom:0;width:100px;z-index:2;pointer-events:none}
+.car-wrap::before{left:0;background:linear-gradient(90deg,#120730,transparent)}
+.car-wrap::after{right:0;background:linear-gradient(270deg,#120730,transparent)}
+.car-track{display:flex;gap:18px;animation:scroll 22s linear infinite;width:max-content}
+.car-track:hover{animation-play-state:paused}
+.car-track img{height:200px;width:auto;border-radius:12px;object-fit:cover;flex-shrink:0;box-shadow:0 10px 28px rgba(0,0,0,.4)}
+
+/* Bonus cards */
+.bon-grid{max-width:960px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.bon{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:28px;display:flex;gap:18px;align-items:flex-start;transition:all .3s;cursor:default}
+.bon:hover{background:rgba(255,98,53,.1);border-color:rgba(255,98,53,.3);transform:translateX(6px)}
+.bon-num{min-width:42px;height:42px;background:linear-gradient(135deg,var(--coral),var(--gold));border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-weight:800;font-size:.95rem;color:#fff;flex-shrink:0}
+.bon-tag{font-size:.68rem;color:var(--gold);font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:5px}
+.bon-title{font-family:var(--fd);font-size:1rem;font-weight:700;color:#fff;margin-bottom:7px;line-height:1.3}
+.bon-desc{font-size:.85rem;color:rgba(255,255,255,.55);line-height:1.6}
+
+/* ── TESTIMONIALS ── */
+.testi{background:var(--cream);padding:100px 20px}
+.testi-grid{max-width:860px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.tc{background:#fff;border-radius:22px;padding:34px;box-shadow:0 4px 28px rgba(0,0,0,.06);border-left:4px solid var(--coral);position:relative;transition:all .4s;cursor:default}
+.tc:hover{transform:translateY(-5px);box-shadow:0 18px 44px rgba(0,0,0,.1)}
+.tc::before{content:'"';position:absolute;top:18px;right:22px;font-size:5rem;font-family:Georgia,serif;color:rgba(255,98,53,.1);line-height:1}
+.tc-text{font-size:.95rem;line-height:1.75;color:var(--text);margin-bottom:22px}
+.tc-auth{display:flex;align-items:center;gap:13px}
+.av{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--coral),var(--violet));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-family:var(--fd);font-size:1rem;flex-shrink:0}
+.an{font-family:var(--fd);font-weight:700;font-size:.95rem;color:var(--deep)}
+.ar{font-size:.78rem;color:var(--muted)}
+.sp{text-align:center;background:#fff;border-radius:20px;padding:28px;max-width:480px;margin:50px auto 0;box-shadow:0 4px 28px rgba(0,0,0,.06)}
+.sp-n{font-family:var(--fd);font-size:3.2rem;font-weight:800;color:var(--coral)}
+.sp-l{color:var(--muted);font-size:.88rem;max-width:280px;margin:.3em auto 0}
+
+/* ── PRICING ── */
+.pricing{background:linear-gradient(135deg,#120730 0%,#1F0C50 55%,#3B1580 100%);padding:100px 20px;text-align:center;position:relative;overflow:hidden}
+.pricing::before{content:'';position:absolute;width:800px;height:800px;background:radial-gradient(circle,rgba(255,186,0,.07) 0%,transparent 60%);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
+.pricing .sh{color:#fff}
+.pricing .lbl{color:var(--gold)}
+
+.price-card{max-width:500px;margin:50px auto 0;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:30px;padding:48px 38px;position:relative;z-index:2}
+.pi{display:flex;align-items:center;gap:12px;color:rgba(255,255,255,.82);font-size:.92rem;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.pi:last-of-type{border:none;margin-bottom:34px}
+.pi::before{content:'✓';width:20px;height:20px;min-width:20px;border-radius:50%;background:var(--mint);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:800}
+.p-old{font-size:1rem;color:rgba(255,255,255,.35);text-decoration:line-through;margin-bottom:4px}
+.p-new{font-family:var(--fd);font-size:5.2rem;font-weight:800;color:var(--gold);line-height:1}
+.p-new sup{font-size:2rem;vertical-align:super}
+.p-lbl{color:rgba(255,255,255,.42);font-size:.8rem;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:34px}
+.cta2{display:block;background:linear-gradient(135deg,var(--gold),#FF9500);color:var(--deep);font-family:var(--fd);font-size:1.25rem;font-weight:800;padding:21px 38px;border-radius:60px;text-decoration:none;text-transform:uppercase;letter-spacing:.5px;box-shadow:0 8px 36px rgba(255,186,0,.4);animation:pulse 2s ease-in-out infinite;transition:all .3s;margin-bottom:16px}
+.cta2:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 18px 46px rgba(255,186,0,.5);animation:none}
+.sec{color:rgba(255,255,255,.42);font-size:.78rem;display:flex;align-items:center;justify-content:center;gap:6px}
+
+/* ── FAQ ── */
+.faq{background:#fff;padding:100px 20px}
+.faq-list{max-width:680px;margin:48px auto 0}
+.fi2{border-bottom:1px solid rgba(0,0,0,.07);overflow:hidden}
+.fq{display:flex;justify-content:space-between;align-items:center;padding:22px 0;cursor:pointer;font-family:var(--fd);font-size:1rem;font-weight:700;color:var(--deep);transition:color .3s;user-select:none;gap:14px}
+.fq:hover{color:var(--coral)}
+.ficon{width:30px;height:30px;min-width:30px;border-radius:50%;background:var(--cream);display:flex;align-items:center;justify-content:center;font-size:1rem;color:var(--coral);transition:all .3s;font-family:var(--fd);font-weight:700}
+.fi2.open .ficon{background:var(--coral);color:#fff;transform:rotate(45deg)}
+.fa{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s;color:var(--muted);font-size:.92rem;line-height:1.75}
+.fa.open{max-height:180px;padding-bottom:22px}
+
+/* ── FOOTER ── */
+footer{background:var(--deep);color:rgba(255,255,255,.4);text-align:center;padding:50px 20px}
+.flogo{font-family:var(--fd);font-size:1.7rem;font-weight:800;color:#fff;margin-bottom:14px}
+.flogo em{font-style:normal;color:var(--gold)}
+.flinks{display:flex;justify-content:center;gap:28px;margin-bottom:20px}
+.flinks a{color:rgba(255,255,255,.35);text-decoration:none;font-size:.82rem;transition:color .3s}
+.flinks a:hover{color:var(--gold)}
+.fcopy{font-size:.78rem}
+
+/* ── ANIMATIONS ── */
+@keyframes slideDown{from{transform:translateY(-100%);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes up{from{transform:translateY(32px);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes right{from{transform:translateX(48px);opacity:0}to{transform:translateX(0);opacity:1}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes pulse{0%,100%{box-shadow:0 6px 28px rgba(255,186,0,.4),0 0 0 0 rgba(255,186,0,.35)}50%{box-shadow:0 6px 28px rgba(255,186,0,.5),0 0 0 12px rgba(255,186,0,0)}}
+@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* Reveal */
+.r{opacity:0;transform:translateY(36px);transition:opacity .7s ease,transform .7s ease}
+.r.v{opacity:1;transform:none}
+
+/* Responsive */
+@media(max-width:768px){
+  .hero-inner{grid-template-columns:1fr;gap:36px;text-align:center}
+  .checks{align-items:center}
+  .img-wrap{order:-1}
+  .feat-grid,.testi-grid,.bon-grid{grid-template-columns:1fr}
+  .price-card{padding:36px 22px}
+  .p-new{font-size:4rem}
+  .safe,.sec{justify-content:center}
+  .flinks{flex-direction:column;gap:12px}
+}
+</style>
+</head>
+<body>
+
+<div class="top-bar"><em>✨ Versión 29.1</em>¡Disponible ahora con 7 bonos por tiempo limitado!</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="stars"></div>
+  <div class="glow1"></div>
+  <div class="glow2"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="badge">🌟 Acceso Vitalicio Sin Mensualidades</div>
+      <h1>Historias y Actividades Bíblicas Que <em>Moldean Corazones</em> y Fortalecen la Fe de los Pequeños</h1>
+      <p>Una manera simple y emocionante de plantar valores eternos en el corazón de sus hijos, con contenidos que despiertan la curiosidad y hacen que se encanten con la Palabra de Dios.</p>
+      <div class="checks">
+        <div class="check">+70 Videos de Historias Bíblicas Animadas</div>
+        <div class="check">+500 Actividades Creativas para Niños</div>
+        <div class="check">Adaptado para TEA y TDAH</div>
+      </div>
+      <a href="https://chk.eduzz.com/27hv624m?currency=USD" class="cta">¡Quiero Acceso Ahora!</a>
+      <div class="safe">🔒 Pago 100% seguro · Acceso inmediato</div>
+    </div>
+    <div class="img-wrap">
+      <div class="fb-badge tl">⏳ Oferta de Lanzamiento</div>
+      <img src="https://qtbkvshbmqlszncxlcuc.supabase.co/storage/v1/object/public/dsl-uploads/sZAxO6RVOcZDR4Ev1t8XPnDNQqf1/7aea3ce9-a2ea-4329-a73f-a7f8644b1217.png" alt="Biblia Play Kids">
+      <div class="fb-badge br">🎉 ¡Menos de 10€!</div>
+    </div>
+  </div>
+</section>
+
+<!-- VERSE -->
+<div class="verse">
+  "Dejen que los niños vengan a mí"
+  <strong>— Mateus 19:14</strong>
+</div>
+
+<!-- WHAT IS -->
+<section class="whatis">
+  <div class="lbl">¿Qué es esto?</div>
+  <h2 class="sh r">¿Qué es Biblia Play Kids?</h2>
+  <p class="sub r">Una plataforma cristiana y 100% segura que convierte el aprendizaje de la Palabra en un momento divertido, inspirador y lleno de la presencia de Dios.</p>
+  <div class="feat-grid">
+    <div class="feat r">
+      <span class="fi">🎬</span>
+      <div class="fn">Videos Animados</div>
+      <p class="fd2">Más de 70 historias bíblicas en video animado que captan la atención y enseñan valores duraderos.</p>
+    </div>
+    <div class="feat r">
+      <span class="fi">👶</span>
+      <div class="fn">Para Niños</div>
+      <p class="fd2">Contenidos con lenguaje sencillo y visual lúdico, creados especialmente para los pequeños.</p>
+    </div>
+    <div class="feat r">
+      <span class="fi">❤️</span>
+      <div class="fn">Apoyo a los Padres</div>
+      <p class="fd2">Ideal para padres ocupados, educadores e iglesias que buscan contenido cristiano de calidad.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BONUSES -->
+<section class="bonuses">
+  <div class="lbl">Lo que obtienes</div>
+  <h2 class="sh r">¡+7 BONOS INCREÍBLES que obtienes AHORA!</h2>
+  <p class="sub r">¡Todo esto viene gratis con tu compra de Biblia Play Kids 29.1!</p>
+
+  <div class="car-wrap r">
+    <div class="car-track">
+      <img src="https://qtbkvshbmqlszncxlcuc.supabase.co/storage/v1/object/public/dsl-uploads/sZAxO6RVOcZDR4Ev1t8XPnDNQqf1/3bdc7ea6-1ce6-4aed-b47e-913e30c089d5.png" alt="">
+      <img src="https://qtbkvshbmqlszncxlcuc.supabase.co/storage/v1/object/public/dsl-uploads/sZAxO6RVOcZDR4Ev1t8XPnDNQqf1/b334fb77-afd0-42e9-a2af-aa601ff5de2e.png" alt="">
+      <img src="https://qtbkvshbmqlszncxlcuc.supabase.co/storage/v1/object/public/dsl-uploads/sZAxO6RVOcZDR4Ev1t8XPnDNQqf1/5cd0f9d7-edc2-4142-8956-823abf95b6de.png" alt="">
+      <img src="https://qtbkvshbmqlszncxlcuc.supabase.co/storage/v1/object/public/dsl-uploads/sZAxO6RVOcZDR4Ev1t8XPnDNQqf1/e4c9199a-496d-484b-a692-934751194b46.png" alt="">
+      <img src="https://qtbkvshbmqlszncxlcuc.supabase.co/storage/v1/object/public/dsl-uploads/sZAxO6RVOcZDR4Ev1t8XPnDNQqf1/b772c27d-b876-4976-af33-071530aa1376.png" alt="">
+      <img src="https://qtbkvshbmqlszncxlcuc.supabase.co/storage/v1/object/public/dsl-uploads/sZAxO6RVOcZDR4Ev1t8XPnDNQqf1/3bdc7ea6-1ce6-4aed-b47e-913e30c089d5.png" alt="">
+      <img src="https://qtbkvshbmqlszncxlcuc.supabase.co/storage/v1/object/public/dsl-uploads/sZAxO6RVOcZDR4Ev1t8XPnDNQqf1/b334fb77-afd0-42e9-a2af-aa601ff5de2e.png" alt="">
+      <img src="https://qtbkvshbmqlszncxlcuc.supabase.co/storage/v1/object/public/dsl-uploads/sZAxO6RVOcZDR4Ev1t8XPnDNQqf1/5cd0f9d7-edc2-4142-8956-823abf95b6de.png" alt="">
+      <img src="https://qtbkvshbmqlszncxlcuc.supabase.co/storage/v1/object/public/dsl-uploads/sZAxO6RVOcZDR4Ev1t8XPnDNQqf1/e4c9199a-496d-484b-a692-934751194b46.png" alt="">
+      <img src="https://qtbkvshbmqlszncxlcuc.supabase.co/storage/v1/object/public/dsl-uploads/sZAxO6RVOcZDR4Ev1t8XPnDNQqf1/b772c27d-b876-4976-af33-071530aa1376.png" alt="">
+    </div>
+  </div>
+
+  <div class="bon-grid">
+    <div class="bon r"><div class="bon-num">#1</div><div><div class="bon-tag">Bono Especial</div><div class="bon-title">70+ Historias en Formato de Librito Digital</div><p class="bon-desc">Accede desde tu celular o tablet. Transforma cualquier momento en aprendizaje bíblico.</p></div></div>
+    <div class="bon r"><div class="bon-num">#2</div><div><div class="bon-tag">Bono Especial</div><div class="bon-title">500+ Actividades Bíblicas</div><p class="bon-desc">Actividades creativas basadas en las historias para fijar las enseñanzas de forma divertida.</p></div></div>
+    <div class="bon r"><div class="bon-num">#3</div><div><div class="bon-tag">Bono Especial</div><div class="bon-title">20 Milagros de Jesús</div><p class="bon-desc">Ilustrados y adaptados para niños. ¡Comprenderán el poder de Cristo de forma emocionante!</p></div></div>
+    <div class="bon r"><div class="bon-num">#4</div><div><div class="bon-tag">Bono Especial</div><div class="bon-title">20 Parábolas de Jesús</div><p class="bon-desc">Las parábolas más conocidas, ilustradas para que los niños comprendan enseñanzas profundas.</p></div></div>
+    <div class="bon r"><div class="bon-num">#5</div><div><div class="bon-tag">Bono Especial</div><div class="bon-title">30 Oraciones con Versículos</div><p class="bon-desc">Oraciones listas con versículos. Perfectas para cultivar el hábito de la oración desde temprano.</p></div></div>
+    <div class="bon r"><div class="bon-num">#6</div><div><div class="bon-tag">Bono Especial</div><div class="bon-title">Salmos: Palabras del Corazón</div><p class="bon-desc">Selección de Salmos para leer en familia y acercar a los niños a la Palabra de Dios.</p></div></div>
+    <div class="bon r" style="grid-column:1/-1;max-width:480px;margin:0 auto;width:100%">
+      <div class="bon-num">#7</div><div><div class="bon-tag">Bono Especial</div><div class="bon-title">Quiz Bíblico Interactivo</div><p class="bon-desc">Preguntas divertidas sobre personajes y enseñanzas para estimular la memoria de los niños.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi">
+  <div class="lbl">Testimonios</div>
+  <h2 class="sh r">Lo que los padres y pastores están diciendo...</h2>
+  <div class="testi-grid">
+    <div class="tc r">
+      <p class="tc-text">"Tener un material adaptado fue el diferencial. Mi hija Alicia tiene TEA y se adaptó muy bien al lenguaje visual y directo de los videos. ¡Lo recomiendo mucho!"</p>
+      <div class="tc-auth"><div class="av">AB</div><div><div class="an">Ana Beatriz</div><div class="ar">Madre de Alicia (6 años – TEA)</div></div></div>
+    </div>
+    <div class="tc r">
+      <p class="tc-text">"Tener un material adaptado fue el diferencial. Mi hija Alicia tiene TEA y se adaptó muy bien al lenguaje visual y directo de los videos. ¡Lo recomiendo mucho!"</p>
+      <div class="tc-auth"><div class="av">RO</div><div><div class="an">Pr. Ricardo Oliveira</div><div class="ar">Ministerio Infantil</div></div></div>
+    </div>
+  </div>
+  <div class="sp r">
+    <div class="sp-n">+200</div>
+    <div class="sp-l">padres y líderes ya transformaron el momento bíblico de sus hijos con Biblia Play Kids</div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing">
+  <div class="lbl">Oferta Especial por Tiempo Limitado</div>
+  <h2 class="sh r">ACCESO COMPLETO VITALICIO</h2>
+  <div class="price-card r">
+    <div class="pi">Acceso Vitalicio sin mensualidades</div>
+    <div class="pi">+70 Videos de Historias Bíblicas</div>
+    <div class="pi">+500 Actividades Bíblicas</div>
+    <div class="pi">Material adaptado para TEA y TDAH</div>
+    <div class="pi">Acceso Offline vía App</div>
+    <div class="pi">7 Bonos Especiales incluidos</div>
+    <div class="p-old">Antes: 97€</div>
+    <div class="p-new"><sup>€</sup>7</div>
+    <div class="p-lbl">Pago único · Sin mensualidades</div>
+    <a href="https://chk.eduzz.com/27hv624m?currency=USD" class="cta2">¡LIBERAR MI ACCESO AHORA!</a>
+    <div class="sec">🔒 Pago 100% seguro vía Eduzz</div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="lbl">Dudas frecuentes</div>
+  <h2 class="sh r">Preguntas Frecuentes</h2>
+  <div class="faq-list">
+    <div class="fi2">
+      <div class="fq" onclick="tog(this)">¿Cómo recibo el acceso?<div class="ficon">+</div></div>
+      <div class="fa">Después del pago recibirás un email con tus datos de acceso en pocos minutos. El acceso es inmediato y vitalicio — sin mensualidades ni sorpresas.</div>
+    </div>
+    <div class="fi2">
+      <div class="fq" onclick="tog(this)">¿El pago es mensual?<div class="ficon">+</div></div>
+      <div class="fa">No. Es un pago único de apenas 7€ y tienes acceso para siempre. Sin renovaciones ni cargos adicionales de ningún tipo.</div>
+    </div>
+    <div class="fi2">
+      <div class="fq" onclick="tog(this)">¿Los niños pueden usarlo solos?<div class="ficon">+</div></div>
+      <div class="fa">Sí. El material fue diseñado con lenguaje sencillo y visual lúdico para que los niños disfruten de forma autónoma, aunque también es ideal para hacer en familia.</div>
+    </div>
+    <div class="fi2">
+      <div class="fq" onclick="tog(this)">¿Funciona en el celular?<div class="ficon">+</div></div>
+      <div class="fa">¡Sí! Funciona en celular, tablet y computadora. Tiene acceso offline vía app para usar en cualquier lugar, sin necesidad de internet.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="flogo">Bíblia Play <em>Kids</em></div>
+  <div class="flinks">
+    <a href="#">Políticas de Privacidad</a>
+    <a href="#">Términos de Uso</a>
+  </div>
+  <p class="fcopy">Copyright © 2026 Biblia Play Kids. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+// FAQ
+function tog(el){
+  const it=el.parentElement, fa=it.querySelector('.fa'), open=it.classList.contains('open');
+  document.querySelectorAll('.fi2').forEach(i=>{i.classList.remove('open');i.querySelector('.fa').classList.remove('open')});
+  if(!open){it.classList.add('open');fa.classList.add('open')}
+}
+
+// Scroll reveal
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach((e,i)=>{
+    if(e.isIntersecting){
+      setTimeout(()=>e.target.classList.add('v'), (e.target.dataset.d||0));
+      obs.unobserve(e.target);
+    }
+  });
+},{threshold:.1});
+document.querySelectorAll('.r').forEach((el,i)=>{el.dataset.d=(i%5)*90;obs.observe(el)});
+</script>
+</body>
+</html>
